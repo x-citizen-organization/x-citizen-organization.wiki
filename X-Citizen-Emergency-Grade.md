@@ -1,4 +1,4 @@
-# Emergency grade
+# Emergency Grade
 
 ## Grade 3
 A single or multiple country event with substantial public health consequences that requires a substantial WCO response and/or substantial international WHO response. Organizational and/or external support required by the WCO is substantial. An Emergency Support Team, run out of the regional office, coordinates the provision of support to the WCO.
