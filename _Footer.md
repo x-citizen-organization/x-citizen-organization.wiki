@@ -1,0 +1,1 @@
+Copyright © 2021 wiki.x-citizen.org. All rights reserved.
